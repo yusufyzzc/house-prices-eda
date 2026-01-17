@@ -9,14 +9,14 @@ The project does **not** include predictive modeling.
 
 It emphasizes data understanding, data quality assessment, and analytical reasoning
 
----
+
 
 ## Dataset
 - Source: Kaggle – *House Prices: Advanced Regression Techniques*
 - Target variable: `SalePrice`
 - The dataset contains both numerical and categorical features describing residential properties in Ames, Iowa, United States.
 
----
+
 
 ## EDA Questions
 The analysis aims to answer the following questions:
@@ -26,7 +26,7 @@ The analysis aims to answer the following questions:
 3. How does overall house quality (`OverallQual`) affect sale price?
 4. Are there any noticeable outliers that could influence the analysis?
 
----
+
 
 ## Key Findings
 - The distribution of `SalePrice` is right-skewed, with most houses concentrated in the mid-price range and a small number of high-priced properties.
@@ -37,7 +37,7 @@ The analysis aims to answer the following questions:
 
 - Visual inspection reveals outliers that may affect statistical analysis and should be considered carefully in further steps.
 
----
+
 
 ## Visualizations
 The following visualizations were used in the analysis:
